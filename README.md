@@ -15,7 +15,7 @@
 
 ---
 
-End-to-end analysis of the **Olist Brazilian E-Commerce** dataset (about 100 thousand orders, 2016–2018, nine related tables) with Python, SQL (SQLite) and pandas, plus a three-page interactive Power BI dashboard.
+End-to-end analysis of the **Olist Brazilian E-Commerce** dataset (about 100 thousand orders, 2016–2018, nine related tables) with Python, SQL (SQLite) and pandas, plus a four-page interactive Power BI dashboard.
 
 ## 🎯 Questions
 
@@ -63,21 +63,27 @@ Revenue is concentrated in a top tier of sellers: the top 10% of 3,095 sellers g
 
 The report is built on tables prepared in the notebook, with explicit DAX measures, Power Query transformations and a custom dark theme: [`powerbi/olist_ecommerce_dashboard.pbix`](powerbi/olist_ecommerce_dashboard.pbix).
 
-### 1. Categories and products
+### 1. Overview
 
-![Categories and products](screenshots/01_categories_products.png)
+![Overview](screenshots/01_overview.png)
+
+Headline metrics of the marketplace on one page.
+
+### 2. Categories and products
+
+![Categories and products](screenshots/02_categories_products.png)
 
 Revenue by product category and the difference between high-volume and high-ticket categories.
 
-### 2. Delivery and reviews
+### 3. Delivery and reviews
 
-![Delivery and reviews](screenshots/02_delivery_reviews.png)
+![Delivery and reviews](screenshots/03_delivery_reviews.png)
 
 KPIs: average review score (4.16), on-time delivery (93%), average delivery time (12 days). Orders delivered on time mostly earn 5-star reviews, while delays cause sharp drops across the 1–3, 4–7 and 7+ day buckets.
 
-### 3. Customers and payments
+### 4. Customers and payments
 
-![Customers and payments](screenshots/03_customers_payments.png)
+![Customers and payments](screenshots/04_customers_payments.png)
 
 KPIs: 95K customers, 3.1% repeat buyers, 99K orders and a 78.34% credit card share of the paid amount. Customer demand is concentrated in São Paulo (SP), followed by RJ and MG.
 
@@ -89,7 +95,7 @@ KPIs: 95K customers, 3.1% repeat buyers, 99K orders and a 78.34% credit card sha
   - Orders with several reviews are reduced to the latest one (529 duplicate rows removed), and delivered orders without a review are excluded.
   - The promised delivery date has no time of day, so lateness is compared by date.
   - Monthly revenue excludes `canceled` and `unavailable` orders.
-- **Power BI:** aggregated tables from the notebook feed three report pages.
+- **Power BI:** aggregated tables from the notebook feed four report pages.
 
 ## 📂 Data and repository structure
 
