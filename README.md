@@ -9,7 +9,7 @@
 ![SQLite](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/m1taxx/REPO_NAME/blob/main/notebook/brazilian_ecommerce.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/m1taxx/brazilian-ecommerce-analytics/blob/main/notebook/brazilian_ecommerce.ipynb)
 
 </div>
 
@@ -67,13 +67,13 @@ The report is built on tables prepared in the notebook, with explicit DAX measur
 
 ![Overview](screenshots/01_overview.png)
 
-Headline metrics of the marketplace on one page.
+KPIs: product revenue (13.59M), items sold (113K), freight (2.25M) and total GMV (15.84M, items plus freight). Monthly revenue and orders show the growth through 2017 and the plateau in 2018, and the top 7 categories are ranked by revenue.
 
 ### 2. Categories and products
 
 ![Categories and products](screenshots/02_categories_products.png)
 
-Revenue by product category and the difference between high-volume and high-ticket categories.
+Top 15 categories by revenue (treemap), revenue vs freight for the top 5, and a table with units sold, revenue, freight and total value. `health_beauty` leads with 1.26M in revenue and about 10K units.
 
 ### 3. Delivery and reviews
 
